@@ -1,0 +1,24 @@
+Configuracion inicial de Git
+
+# Configurar usuario (global)
+git config --global user.name "Tu Nombre"
+git config --global user.email "tu@email.com"
+
+#verfiicacion de datos
+git config--list
+
+# Iniciar un seguimiento
+git init
+
+u -> untracked no estamos seguiendo este archivo
+a => added este archivo esta siendo contralado o seguido por git
+m => modified este archivo fue modificado
+
+#Agregar un archivo a seguimiento
+git add ComandosGit.txt
+#Agrega a seguimiento todo lo nuevo
+git add .
+
+#Guardar cambio
+siempre antes de guardar un cambion todos los archivos deberian estar en modo A
+git commit -m "mensaje guia"
