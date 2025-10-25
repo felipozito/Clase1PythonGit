@@ -1,13 +1,10 @@
 Inicio base del proyecto
 
 estoy en la rama 1
-<<<<<<< HEAD
 estoy en la rama 2
 
-=======
 estoy en rama1
 danando el codigo
->>>>>>> rama1
 
 
 
