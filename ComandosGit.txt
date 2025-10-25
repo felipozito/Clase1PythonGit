@@ -22,3 +22,14 @@ git add .
 #Guardar cambio
 siempre antes de guardar un cambion todos los archivos deberian estar en modo A
 git commit -m "mensaje guia"
+
+#Ramas o Branch
+# muestra las ramas existentes
+git branch
+# Crea una rama
+git branch nombre
+# cambia de rama 
+git checkout nombre
+
+#Merge o unir ramas
+git merge nombre
